@@ -1,0 +1,27 @@
+#include<iostream>
+#include<iomanip>
+#include<cmath>
+using namespace std;
+
+int main() {
+    double a, b, c;
+    cout << "Enter the coefficients a, b, c: ";
+    cin >> a >> b >> c;
+
+    double d = b * b - 4 * a * c; // المعادلة التحت الجذر نفسها
+    double x1, x2, real, imag;
+
+    if (d >= 0) {
+        x1 = (-b + sqrt(d)) / (2 * a);
+        x2 = (-b - sqrt(d)) / (2 * a);
+        cout << "Roots are " << x1 << " and " << x2 << endl;
+    } else {
+        real = -b / (2 * a);
+        imag = sqrt(-d) / (2 * a);
+        cout << "Roots are " << real << " + " << imag << "i and " << real << " - " << imag << "i" << endl;
+    }
+
+    system("PAUSE");
+    return 0;
+}
+ 
